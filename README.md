@@ -310,20 +310,6 @@ Instead of using static revision schedules, this project uses Machine Learning t
 * AI Study Coach
 * Multi-User Analytics
 
----
-
-# 👨‍💻 Author
-
-Harihara Suthan
-
-Computer Science Engineering Student
-
-Passionate about:
-
-* Machine Learning
-* Data Science
-* Learning Systems
-* Educational Technology
 
 ---
 
